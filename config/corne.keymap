@@ -9,6 +9,15 @@
 #include <dt-bindings/zmk/keys.h>
 
 / {
+    behaviors {
+        enterDBTapQuote: enterDBTapQuote {
+            compatible = "zmk,behavior-tap-dance";
+            label = "ENTERDBTAPQUOTE";
+            #binding-cells = <0>;
+            bindings = <&kp SINGLE_QUOTE>, <&kp RETURN>;
+        };
+    };
+
     keymap {
         compatible = "zmk,keymap";
 
@@ -22,7 +31,7 @@
             display-name = "Base";
             bindings = <
 &kp TAB       &kp Q  &kp W  &kp E             &kp R  &kp T        &kp Y         &kp U  &kp I         &kp O    &kp P     &kp BSPC
-&kp CAPSLOCK  &kp A  &kp S  &kp D             &kp F  &kp G        &kp H         &kp J  &kp K         &kp L    &kp SEMI  &kp RETURN
+&kp CAPSLOCK  &kp A  &kp S  &kp D             &kp F  &kp G        &kp H         &kp J  &kp K         &kp L    &kp SEMI  &enterDBTapQuote
 &kp LSHFT     &kp Z  &kp X  &kp C             &kp V  &kp B        &kp N         &kp M  &kp COMMA     &kp DOT  &kp FSLH  &kp LEFT_GUI
                             &kp LEFT_CONTROL  &mo 1  &kp SPACE    &kp LEFT_WIN  &mo 2  &kp LEFT_ALT
             >;
