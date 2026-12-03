@@ -83,7 +83,7 @@
 &kp TAB       &kp Q                &kp W            &kp E             &kp R                   &kp T          &kp Y        &kp U                     &kp I            &kp O            &kp P     &kp BSPC
 &kp CAPSLOCK  &HML LEFT_CONTROL A  &HML LEFT_GUI S  &HML LEFT_ALT D   &HMShiftL LEFT_SHIFT F  &kp G          &kp H        &HMRShiftR RIGHT_SHIFT J  &HMR LEFT_ALT K  &HMR LEFT_GUI L  &kp SEMI  &enterDBTapQuote
 &kp LSHFT     &kp Z                &kp X            &kp C             &kp V                   &kp B          &kp N        &kp M                     &kp COMMA        &kp DOT          &kp FSLH  &kp LEFT_GUI
-                                                    &kp LEFT_CONTROL  &kp PERIOD              &lt 2 SPACE    &lt 1 GRAVE  &kp MINUS                 &kp LEFT_ALT
+                                                    &kp LEFT_CONTROL  &kp PERIOD              &lt 2 SPACE    &lt 1 ENTER  &kp MINUS                 &kp LEFT_ALT
             >;
         };
 
@@ -96,10 +96,10 @@
 
             display-name = "Number";
             bindings = <
-&kp TAB  &kp EXCLAMATION  &kp AT_SIGN  &kp HASH  &kp DOLLAR  &kp PERCENT    &kp CARET     &kp AMPERSAND  &kp ASTERISK  &kp LEFT_PARENTHESIS  &kp RIGHT_PARENTHESIS  &kp BSPC
-&trans   &kp N1           &kp N2       &kp N3    &kp N4      &kp N5         &kp NUMBER_6  &kp NUMBER_7   &kp N8        &kp NUMBER_9          &kp N0                 &trans
-&trans   &trans           &trans       &trans    &trans      &trans         &bt BT_CLR    &bt BT_SEL 0   &bt BT_SEL 1  &bt BT_SEL 2          &bt BT_SEL 3           &bt BT_SEL 4
-                                       &trans    &trans      &trans         &trans        &trans         &trans
+&trans  &kp EXCLAMATION  &kp AT_SIGN  &kp HASH  &kp DOLLAR  &kp PERCENT    &kp CARET     &kp AMPERSAND  &kp ASTERISK  &kp LEFT_PARENTHESIS  &kp RIGHT_PARENTHESIS  &trans
+&trans  &kp N1           &kp N2       &kp N3    &kp N4      &kp N5         &kp NUMBER_6  &kp NUMBER_7   &kp N8        &kp NUMBER_9          &kp N0                 &trans
+&trans  &trans           &trans       &trans    &trans      &trans         &trans        &trans         &trans        &trans                &trans                 &trans
+                                      &trans    &trans      &trans         &trans        &trans         &trans
             >;
         };
 
@@ -112,20 +112,20 @@
 
             display-name = "Symbol";
             bindings = <
-&kp TAB    &trans  &trans  &trans    &trans  &trans       &kp CARET  &kp AMPS   &kp KP_MULTIPLY  &kp LPAR  &kp RPAR  &kp BSPC
-&kp LCTRL  &trans  &trans  &trans    &trans  &trans       &kp MINUS  &kp EQUAL  &kp LBKT         &kp RBKT  &kp BSLH  &kp GRAVE
-&kp LSHFT  &trans  &trans  &trans    &trans  &trans       &kp UNDER  &kp PLUS   &kp LBRC         &kp RBRC  &kp PIPE  &kp TILDE
-                           &kp LGUI  &trans  &kp SPACE    &kp RET    &trans     &kp RALT
+&trans  &trans  &trans  &trans  &trans  &trans    &kp CARET  &kp AMPS   &kp KP_MULTIPLY  &kp LPAR  &kp RPAR  &trans
+&trans  &trans  &trans  &trans  &trans  &trans    &kp MINUS  &kp EQUAL  &kp LBKT         &kp RBKT  &kp BSLH  &kp GRAVE
+&trans  &trans  &trans  &trans  &trans  &trans    &kp UNDER  &kp PLUS   &kp LBRC         &kp RBRC  &kp PIPE  &kp TILDE
+                        &trans  &trans  &trans    &trans     &trans     &trans
             >;
         };
 
         navigation_layer {
             display-name = "Navigation";
             bindings = <
-&trans  &trans  &trans  &trans  &trans  &trans    &trans  &trans  &trans  &trans  &trans  &trans
-&trans  &trans  &trans  &trans  &trans  &trans    &trans  &trans  &trans  &trans  &trans  &trans
-&trans  &trans  &trans  &trans  &trans  &trans    &trans  &trans  &trans  &trans  &trans  &trans
-                        &trans  &trans  &trans    &trans  &trans  &trans
+&bt BT_CLR  &bt BT_SEL 0  &bt BT_SEL 1  &bt BT_SEL 2  &bt BT_SEL 3  &bt BT_SEL 4    &trans    &trans    &trans        &trans     &trans  &trans
+&trans      &trans        &trans        &trans        &trans        &trans          &kp LEFT  &kp DOWN  &kp UP_ARROW  &kp RIGHT  &trans  &trans
+&trans      &trans        &trans        &trans        &trans        &trans          &trans    &trans    &trans        &trans     &trans  &trans
+                                        &trans        &trans        &trans          &trans    &trans    &trans
             >;
         };
 
@@ -140,5 +140,14 @@
         };
 
         extra_3 { status = "reserved"; };
+    };
+
+    conditional_layers {
+        compatible = "zmk,conditional-layers";
+
+        NavigationLayer {
+            if-layers = <1 2>;
+            then-layer = <3>;
+        };
     };
 };
