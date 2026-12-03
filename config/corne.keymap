@@ -80,10 +80,10 @@
 
             display-name = "Base";
             bindings = <
-&kp TAB       &kp Q                &kp W            &kp E             &kp R                   &kp T          &kp Y           &kp U                     &kp I            &kp O            &kp P     &kp BSPC
-&kp CAPSLOCK  &HML LEFT_CONTROL A  &HML LEFT_GUI S  &HML LEFT_ALT D   &HMShiftL LEFT_SHIFT F  &kp G          &kp H           &HMRShiftR RIGHT_SHIFT J  &HMR LEFT_ALT K  &HMR LEFT_GUI L  &kp SEMI  &enterDBTapQuote
-&kp LSHFT     &kp Z                &kp X            &kp C             &kp V                   &kp B          &kp N           &kp M                     &kp COMMA        &kp DOT          &kp FSLH  &kp LEFT_GUI
-                                                    &kp LEFT_CONTROL  &kp PERIOD              &lt 2 SPACE    &lt 1 LEFT_GUI  &kp MINUS                 &kp LEFT_ALT
+&kp TAB       &kp Q                &kp W            &kp E            &kp R                   &kp T          &kp Y               &kp U                     &kp I            &kp O            &kp P     &kp BSPC
+&kp CAPSLOCK  &HML LEFT_CONTROL A  &HML LEFT_GUI S  &HML LEFT_ALT D  &HMShiftL LEFT_SHIFT F  &kp G          &kp H               &HMRShiftR RIGHT_SHIFT J  &HMR LEFT_ALT K  &HMR LEFT_GUI L  &kp SEMI  &enterDBTapQuote
+&kp LSHFT     &kp Z                &kp X            &kp C            &kp V                   &kp B          &kp N               &kp M                     &kp COMMA        &kp DOT          &kp FSLH  &kp LEFT_GUI
+                                                    &kp LEFT_GUI     &kp PERIOD              &lt 2 SPACE    &lt 1 LEFT_CONTROL  &kp MINUS                 &kp LEFT_ALT
             >;
         };
 
