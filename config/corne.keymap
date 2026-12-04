@@ -66,6 +66,39 @@
             hold-trigger-on-release;
             flavor = "tap-preferred";
         };
+
+        TMBShiftL: TMBShiftL {
+            compatible = "zmk,behavior-hold-tap";
+            label = "TMBSHIFTL";
+            bindings = <&kp>, <&kp>;
+
+            #binding-cells = <2>;
+            tapping-term-ms = <200>;
+            retro-tap;
+            hold-trigger-key-positions = <39 40 41 6 7 8 9 10 11 35 23 34 22 21 20 19 18 30 31 33 32 38 37 36 3 2 1 0 12 24 25 26 27 29 28 17 16 15 14 13 5 4>;
+            hold-trigger-on-release;
+        };
+
+        TMBShiftR: TMBShiftR {
+            compatible = "zmk,behavior-hold-tap";
+            label = "TMBSHIFTR";
+            bindings = <&kp>, <&kp>;
+
+            #binding-cells = <2>;
+            tapping-term-ms = <200>;
+            retro-tap;
+            hold-trigger-key-positions = <39 40 41 6 7 8 9 10 11 35 23 34 22 21 20 19 18 30 31 33 32 38 37 36 3 2 1 0 12 24 25 26 27 29 28 17 16 15 14 13 5 4>;
+            hold-trigger-on-release;
+        };
+
+        BKSPDelete: BKSPDelete {
+            compatible = "zmk,behavior-mod-morph";
+            label = "BKSPDELETE";
+            bindings = <&kp BACKSPACE>, <&kp DELETE>;
+
+            #binding-cells = <0>;
+            mods = <(MOD_RSFT|MOD_LSFT)>;
+        };
     };
 
     keymap {
@@ -80,10 +113,10 @@
 
             display-name = "Base";
             bindings = <
-&kp TAB       &kp Q                &kp W            &kp E             &kp R                   &kp T          &kp Y        &kp U                     &kp I            &kp O            &kp P     &kp BSPC
-&kp CAPSLOCK  &HML LEFT_CONTROL A  &HML LEFT_GUI S  &HML LEFT_ALT D   &HMShiftL LEFT_SHIFT F  &kp G          &kp H        &HMRShiftR RIGHT_SHIFT J  &HMR LEFT_ALT K  &HMR LEFT_GUI L  &kp SEMI  &enterDBTapQuote
-&kp LSHFT     &kp Z                &kp X            &kp C             &kp V                   &kp B          &kp N        &kp M                     &kp COMMA        &kp DOT          &kp FSLH  &kp LEFT_GUI
-                                                    &kp LEFT_CONTROL  &kp PERIOD              &lt 2 SPACE    &lt 1 ENTER  &kp MINUS                 &kp LEFT_ALT
+&kp TAB       &kp Q  &kp W            &kp E             &kp R                         &kp T          &kp Y        &kp U                        &kp I            &kp O            &kp P     &BKSPDelete
+&kp CAPSLOCK  &kp A  &HML LEFT_GUI S  &HML LEFT_ALT D   &HMShiftL LEFT_SHIFT F        &kp G          &kp H        &HMRShiftR RIGHT_SHIFT J     &HMR LEFT_ALT K  &HMR LEFT_GUI L  &kp SEMI  &enterDBTapQuote
+&kp LSHFT     &kp Z  &kp X            &kp C             &kp V                         &kp B          &kp N        &kp M                        &kp COMMA        &kp DOT          &kp FSLH  &kp LEFT_GUI
+                                      &kp LEFT_CONTROL  &TMBShiftL LEFT_SHIFT PERIOD  &lt 2 SPACE    &lt 1 ENTER  &TMBShiftR LEFT_SHIFT MINUS  &kp LEFT_ALT
             >;
         };
 
