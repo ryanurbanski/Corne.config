@@ -101,6 +101,22 @@
         };
     };
 
+    combos {
+        compatible = "zmk,combos";
+
+        paren_left {
+            bindings = <&kp LEFT_PARENTHESIS>;
+            key-positions = <16 15>;
+            layers = <0 1 2>;
+        };
+
+        paren_right {
+            bindings = <&kp RIGHT_PARENTHESIS>;
+            key-positions = <19 20>;
+            layers = <0 1 2>;
+        };
+    };
+
     keymap {
         compatible = "zmk,keymap";
 
