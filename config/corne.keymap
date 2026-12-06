@@ -106,6 +106,18 @@
         };
     };
 
+    macros {
+        open_chrome: open_chrome {
+            compatible = "zmk,behavior-macro";
+            #binding-cells = <0>;
+            bindings =
+                <&macro_wait_time 400>,
+                <&macro_tap &kp RG(R)>,
+                <&macro_wait_time 20>,
+                <&macro_tap &kp C &kp H &kp R &kp O &kp M &kp E &kp RET>;
+        };
+    };
+
     combos {
         compatible = "zmk,combos";
 
