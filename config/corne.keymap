@@ -112,9 +112,11 @@
             #binding-cells = <0>;
             bindings =
                 <&macro_wait_time 400>,
-                <&macro_tap &kp RG(R)>,
+                <&macro_tap>,
+                <&kp RG(R)>,
                 <&macro_wait_time 20>,
-                <&macro_tap &kp C &kp H &kp R &kp O &kp M &kp E &kp RET>;
+                <&macro_tap>,
+                <&kp C &kp H &kp R &kp O &kp M &kp E &kp RET>;
         };
     };
 
@@ -255,7 +257,7 @@
             display-name = "System";
             bindings = <
 &bt BT_CLR  &bt BT_SEL 0  &bt BT_SEL 1  &bt BT_SEL 2  &bt BT_SEL 3  &bt BT_SEL 4    &trans  &trans  &trans  &trans  &trans  &trans
-&trans      &trans        &trans        &trans        &trans        &trans          &trans  &trans  &trans  &trans  &trans  &trans
+&trans      &trans        &trans        &trans        &open_chrome  &trans          &trans  &trans  &trans  &trans  &trans  &trans
 &trans      &trans        &trans        &trans        &trans        &trans          &trans  &trans  &trans  &trans  &trans  &trans
                                         &trans        &trans        &trans          &trans  &trans  &trans
             >;
