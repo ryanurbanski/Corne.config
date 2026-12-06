@@ -219,9 +219,9 @@
         navigation_layer {
             display-name = "Navigation";
             bindings = <
-&bt BT_CLR  &trans  &kp W   &trans  &bt BT_PRV  &bt BT_NXT    &kp Y     &trans    &kp I         &trans     &kp P   &trans
-&trans      &kp A   &trans  &trans  &trans      &trans        &kp LEFT  &kp DOWN  &kp UP_ARROW  &kp RIGHT  &trans  &trans
-&trans      &trans  &kp X   &trans  &trans      &kp B         &trans    &trans    &trans        &trans     &trans  &trans
+&bt BT_CLR  &trans  &kp W   &trans  &bt BT_PRV  &bt BT_NXT    &kp Y     &trans    &kp I         &trans      &kp P   &trans
+&trans      &kp A   &trans  &trans  &trans      &trans        &kp LEFT  &kp DOWN  &kp UP_ARROW  &kp RIGHT   &trans  &trans
+&trans      &trans  &kp X   &trans  &trans      &kp B         &trans    &trans    &trans        &kp PERIOD  &trans  &trans
                             &trans  &trans      &trans        &trans    &trans    &trans
             >;
         };
