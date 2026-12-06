@@ -121,7 +121,7 @@
         bracket_left {
             bindings = <&kp LEFT_BRACKET>;
             key-positions = <15 14>;
-            layers = <0 3 4 1>;
+            layers = <0 3 1 2>;
         };
 
         bracket_right {
