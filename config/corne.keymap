@@ -216,13 +216,13 @@
             >;
         };
 
-        navigation_layer {
-            display-name = "Navigation";
+        vim_layer {
+            display-name = "Vim Navigation";
             bindings = <
-&bt BT_CLR  &trans  &kp W   &trans  &bt BT_PRV  &bt BT_NXT    &kp Y     &trans    &kp I         &trans      &kp P   &to 0
-&trans      &kp A   &trans  &trans  &trans      &trans        &kp LEFT  &kp DOWN  &kp UP_ARROW  &kp RIGHT   &trans  &trans
-&trans      &trans  &kp X   &trans  &trans      &kp B         &trans    &trans    &trans        &kp PERIOD  &trans  &to 1
-                            &trans  &trans      &trans        &trans    &trans    &trans
+&bt BT_CLR  &trans        &kp LC(RIGHT)  &trans         &bt BT_PRV  &bt BT_NXT      &kp LC(C)  &kp PAGE_UP  &kp HOME      &trans     &kp LC(V)  &to 0
+&trans      &kp LC(HOME)  &trans         &kp PAGE_DOWN  &trans      &kp LC(END)     &kp LEFT   &kp DOWN     &kp UP_ARROW  &kp RIGHT  &trans     &trans
+&trans      &trans        &kp LC(X)      &trans         &trans      &kp LC(LEFT)    &trans     &trans       &trans        &kp END    &trans     &to 1
+                                         &trans         &trans      &trans          &trans     &trans       &trans
             >;
         };
 
