@@ -268,10 +268,10 @@
         system_layer {
             display-name = "System";
             bindings = <
-&trans  &bt BT_SEL 0  &bt BT_SEL 1  &bt BT_SEL 2  &bt BT_SEL 3  &bt BT_SEL 4    &bt BT_CLR  &to 0   &to 1   &trans  &trans  &trans
-&trans  &trans        &trans        &trans        &open_chrome  &trans          &trans      &trans  &trans  &trans  &trans  &trans
-&trans  &trans        &trans        &trans        &trans        &trans          &trans      &trans  &trans  &trans  &trans  &trans
-                                    &trans        &trans        &trans          &trans      &trans  &trans
+&trans  &bt BT_SEL 0  &bt BT_SEL 1  &bt BT_SEL 2    &bt BT_SEL 3  &bt BT_SEL 4    &bt BT_CLR  &to 0   &to 1   &trans  &trans  &trans
+&trans  &trans        &trans        &open_terminal  &open_chrome  &trans          &trans      &trans  &trans  &trans  &trans  &trans
+&trans  &trans        &trans        &trans          &trans        &trans          &trans      &trans  &trans  &trans  &trans  &trans
+                                    &trans          &trans        &trans          &trans      &trans  &trans
             >;
         };
 
