@@ -27,6 +27,7 @@
             retro-tap;
             hold-trigger-key-positions = <0 1 2 12 24 25 13 14 26 27 28 29 17 16 15 3 4 5 36 37 38 39 40 41 8 9 10 11 23 35 34 33>;
             hold-trigger-on-release;
+            flavor = "tap-preferred";
         };
 
         HMShiftL: HMShiftL {
@@ -39,6 +40,7 @@
             retro-tap;
             hold-trigger-key-positions = <39 40 41 6 7 8 9 10 11 35 23 34 22 21 20 19 18 30 31 33 32 38 37 36 3 2 1 0 12 24 25 26 27>;
             hold-trigger-on-release;
+            flavor = "tap-preferred";
         };
 
         HMR: HMR {
@@ -107,49 +109,49 @@
         paren_left {
             bindings = <&kp LEFT_PARENTHESIS>;
             key-positions = <16 15>;
-            layers = <0 1 2>;
+            layers = <0 2 3>;
         };
 
         paren_right {
             bindings = <&kp RIGHT_PARENTHESIS>;
             key-positions = <19 20>;
-            layers = <0 1 2>;
+            layers = <0 2 3>;
         };
 
         bracket_left {
             bindings = <&kp LEFT_BRACKET>;
             key-positions = <15 14>;
-            layers = <0 2 3>;
+            layers = <0 3 4>;
         };
 
         bracket_right {
             bindings = <&kp RIGHT_BRACKET>;
             key-positions = <20 21>;
-            layers = <0 1 2>;
+            layers = <0 2 3>;
         };
 
         brace_left {
             bindings = <&kp LEFT_BRACE>;
             key-positions = <14 13>;
-            layers = <0 1 2>;
+            layers = <0 2 3>;
         };
 
         brace_right {
             bindings = <&kp RIGHT_BRACE>;
             key-positions = <21 22>;
-            layers = <0 2 1>;
+            layers = <0 3 2>;
         };
 
         lessthan_left {
             bindings = <&kp LESS_THAN>;
             key-positions = <16 17>;
-            layers = <0 1 2>;
+            layers = <0 2 3>;
         };
 
         greaterthan_right {
             bindings = <&kp GREATER_THAN>;
             key-positions = <19 18>;
-            layers = <0 1 2>;
+            layers = <0 2 3>;
         };
     };
 
@@ -163,12 +165,22 @@
             // | SHFT |  Z  |  X  |  C  |  V  |  B  |   |  N  |  M   |  ,  |  .  |  /  | ESC  |
             //                    | GUI | LWR | SPC |   | ENT | RSE  | ALT |
 
-            display-name = "Base";
+            display-name = "WinAHK Base";
             bindings = <
-&kp TAB       &kp Q  &kp W            &kp E             &kp R                         &kp T          &kp Y        &kp U                        &kp I            &kp O            &kp P     &BKSPDelete
-&kp CAPSLOCK  &kp A  &HML LEFT_GUI S  &HML LEFT_ALT D   &HMShiftL LEFT_SHIFT F        &kp G          &kp H        &HMRShiftR RIGHT_SHIFT J     &HMR LEFT_ALT K  &HMR LEFT_GUI L  &kp SEMI  &enterDBTapQuote
-&kp LSHFT     &kp Z  &kp X            &kp C             &kp V                         &kp B          &kp N        &kp M                        &kp COMMA        &kp DOT          &kp FSLH  &kp LEFT_GUI
-                                      &kp LEFT_CONTROL  &TMBShiftL LEFT_SHIFT PERIOD  &lt 2 SPACE    &lt 1 ENTER  &TMBShiftR LEFT_SHIFT MINUS  &kp LEFT_ALT
+&kp TAB       &kp Q  &kp W            &kp E             &kp R                        &kp T          &kp Y        &kp U                             &kp I            &kp O            &kp P     &BKSPDelete
+&kp CAPSLOCK  &kp A  &HML LEFT_GUI S  &HML LEFT_ALT D   &HMShiftL LEFT_SHIFT F       &kp G          &kp H        &HMRShiftR RIGHT_SHIFT J          &HMR LEFT_ALT K  &HMR LEFT_GUI L  &kp SEMI  &kp SQT
+&kp LSHFT     &kp Z  &kp X            &kp C             &kp V                        &kp B          &kp N        &kp M                             &kp COMMA        &kp DOT          &kp FSLH  &kp LEFT_GUI
+                                      &kp LEFT_CONTROL  &TMBShiftL LEFT_SHIFT MINUS  &lt 3 SPACE    &lt 2 ENTER  &TMBShiftR LEFT_SHIFT UNDERSCORE  &kp LEFT_ALT
+            >;
+        };
+
+        win_native_base {
+            display-name = "Win Native Base";
+            bindings = <
+&kp TAB       &kp Q  &kp W            &kp E             &kp R                        &kp T          &kp Y        &kp U                        &kp I            &kp O            &kp P     &BKSPDelete
+&kp CAPSLOCK  &kp A  &HML LEFT_GUI S  &HML LEFT_ALT D   &HMShiftL LEFT_SHIFT F       &kp G          &kp H        &HMRShiftR RIGHT_SHIFT J     &HMR LEFT_ALT K  &HMR LEFT_GUI L  &kp SEMI  &kp SQT
+&kp LSHFT     &kp Z  &kp X            &kp C             &kp V                        &kp B          &kp N        &kp M                        &kp COMMA        &kp DOT          &kp FSLH  &kp LEFT_GUI
+                                      &kp LEFT_CONTROL  &TMBShiftL LEFT_SHIFT MINUS  &lt 3 SPACE    &lt 2 ENTER  &TMBShiftR LEFT_SHIFT UNDER  &kp LEFT_ALT
             >;
         };
 
@@ -181,7 +193,7 @@
 
             display-name = "Number";
             bindings = <
-&trans  &kp EXCLAMATION  &kp AT_SIGN  &kp HASH  &kp DOLLAR  &kp PERCENT    &kp CARET      &kp AMPERSAND  &kp ASTERISK  &kp LEFT_PARENTHESIS  &kp RIGHT_PARENTHESIS  &trans
+&trans  &kp EXCLAMATION  &kp AT_SIGN  &kp HASH  &kp DOLLAR  &kp PERCENT    &kp CARET      &kp AMPERSAND  &kp ASTERISK  &kp LEFT_PARENTHESIS  &kp RIGHT_PARENTHESIS  &BKSPDelete
 &trans  &kp N1           &kp N2       &kp N3    &kp N4      &kp N5         &kp NUMBER_6   &kp NUMBER_7   &kp N8        &kp NUMBER_9          &kp N0                 &kp EQUAL
 &trans  &trans           &trans       &trans    &kp SLASH   &trans         &kp BACKSLASH  &kp PLUS       &kp MINUS     &kp ASTERISK          &trans                 &trans
                                       &trans    &trans      &trans         &trans         &trans         &trans
@@ -224,8 +236,6 @@
             >;
         };
 
-        extra_3 { status = "reserved"; };
-
         system_layer {
             display-name = "System";
             bindings = <
@@ -235,14 +245,16 @@
                                         &trans        &trans        &trans          &trans  &trans  &trans
             >;
         };
+
+        extra_3 { status = "reserved"; };
     };
 
     conditional_layers {
         compatible = "zmk,conditional-layers";
 
         NavigationLayer {
-            if-layers = <1 2>;
-            then-layer = <3>;
+            if-layers = <2 3>;
+            then-layer = <4>;
         };
     };
 };
