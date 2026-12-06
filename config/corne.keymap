@@ -236,10 +236,10 @@
         vim_layer {
             display-name = "Vim Navigation";
             bindings = <
-&bt BT_CLR  &trans        &kp LC(RIGHT)  &trans         &bt BT_PRV  &bt BT_NXT      &kp LC(C)  &kp PAGE_UP  &kp HOME      &trans     &kp LC(V)  &to 1
-&trans      &kp LC(HOME)  &trans         &kp PAGE_DOWN  &trans      &kp LC(END)     &kp LEFT   &kp DOWN     &kp UP_ARROW  &kp RIGHT  &trans     &trans
-&trans      &trans        &kp LC(X)      &trans         &trans      &kp LC(LEFT)    &trans     &trans       &trans        &kp END    &trans     &to 0
-                                         &trans         &trans      &trans          &trans     &trans       &trans
+&trans  &trans        &kp LC(RIGHT)  &trans         &trans  &trans          &kp LC(C)  &kp PAGE_UP  &kp HOME      &trans     &kp LC(V)  &trans
+&trans  &kp LC(HOME)  &trans         &kp PAGE_DOWN  &trans  &kp LC(END)     &kp LEFT   &kp DOWN     &kp UP_ARROW  &kp RIGHT  &trans     &trans
+&trans  &trans        &kp LC(X)      &trans         &trans  &kp LC(LEFT)    &trans     &trans       &trans        &kp END    &trans     &trans
+                                     &trans         &trans  &trans          &trans     &trans       &trans
             >;
         };
 
@@ -256,10 +256,10 @@
         system_layer {
             display-name = "System";
             bindings = <
-&bt BT_CLR  &bt BT_SEL 0  &bt BT_SEL 1  &bt BT_SEL 2  &bt BT_SEL 3  &bt BT_SEL 4    &trans  &trans  &trans  &trans  &trans  &trans
-&trans      &trans        &trans        &trans        &open_chrome  &trans          &trans  &trans  &trans  &trans  &trans  &trans
-&trans      &trans        &trans        &trans        &trans        &trans          &trans  &trans  &trans  &trans  &trans  &trans
-                                        &trans        &trans        &trans          &trans  &trans  &trans
+&trans  &bt BT_SEL 0  &bt BT_SEL 1  &bt BT_SEL 2  &bt BT_SEL 3  &bt BT_SEL 4    &bt BT_CLR  &to 0   &to 1   &trans  &trans  &trans
+&trans  &trans        &trans        &trans        &open_chrome  &trans          &trans      &trans  &trans  &trans  &trans  &trans
+&trans  &trans        &trans        &trans        &trans        &trans          &trans      &trans  &trans  &trans  &trans  &trans
+                                    &trans        &trans        &trans          &trans      &trans  &trans
             >;
         };
 
