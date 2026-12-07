@@ -248,10 +248,10 @@
         vim_layer {
             display-name = "Vim Navigation";
             bindings = <
-&trans  &trans        &kp LC(RIGHT)  &trans         &trans  &trans          &kp LC(C)  &kp PAGE_UP  &kp HOME      &trans     &kp LC(V)  &trans
-&trans  &kp LC(HOME)  &trans         &kp PAGE_DOWN  &trans  &kp LC(END)     &kp LEFT   &kp DOWN     &kp UP_ARROW  &kp RIGHT  &trans     &trans
-&trans  &trans        &kp LC(X)      &trans         &trans  &kp LC(LEFT)    &trans     &trans       &trans        &kp END    &trans     &trans
-                                     &trans         &trans  &trans          &trans     &trans       &trans
+&trans  &trans        &kp LC(RIGHT)  &trans                       &trans  &trans          &kp LC(C)  &kp PAGE_UP  &kp HOME      &trans     &kp LC(V)  &trans
+&trans  &kp LC(HOME)  &trans         &HML LEFT_CONTROL PAGE_DOWN  &trans  &kp LC(END)     &kp LEFT   &kp DOWN     &kp UP_ARROW  &kp RIGHT  &trans     &trans
+&trans  &trans        &kp LC(X)      &trans                       &trans  &kp LC(LEFT)    &trans     &trans       &trans        &kp END    &trans     &trans
+                                     &trans                       &trans  &trans          &trans     &trans       &trans
             >;
         };
 
