@@ -216,9 +216,9 @@
         mac_native_base {
             display-name = "Mac Native Base";
             bindings = <
-&kp TAB       &kp Q            &kp W                &kp E             &kp R                   &kp T          &kp Y        &kp U                        &kp I             &kp O             &kp P                         &BKSPDelete
-&lt 8 ESCAPE  &HML LEFT_ALT A  &HML LEFT_CONTROL S  &HML LEFT_GUI D   &HMShiftL LEFT_SHIFT F  &kp G          &kp H        &HMRShiftR RIGHT_SHIFT J     &HMR RIGHT_GUI K  &HMR RIGHT_ALT L  &HMR RIGHT_CONTROL SEMICOLON  &kp SQT
-&kp LSHFT     &kp Z            &kp X                &kp C             &kp V                   &kp B          &kp N        &kp M                        &kp COMMA         &kp DOT           &kp FSLH                      &kp RIGHT_ALT
+&kp TAB       &kp Q            &kp W                &kp E             &kp R                   &kp T          &kp Y        &kp U                        &kp I             &kp O                 &kp P                     &BKSPDelete
+&lt 8 ESCAPE  &HML LEFT_ALT A  &HML LEFT_CONTROL S  &HML LEFT_GUI D   &HMShiftL LEFT_SHIFT F  &kp G          &kp H        &HMRShiftR RIGHT_SHIFT J     &HMR RIGHT_GUI K  &HMR RIGHT_CONTROL L  &HMR RIGHT_ALT SEMICOLON  &kp SQT
+&kp LSHFT     &kp Z            &kp X                &kp C             &kp V                   &kp B          &kp N        &kp M                        &kp COMMA         &kp DOT               &kp FSLH                  &kp RIGHT_ALT
                                                     &kp LEFT_CONTROL  &lt 5 MINUS             &lt 4 SPACE    &lt 3 ENTER  &TMBShiftR LEFT_SHIFT UNDER  &kp LEFT_GUI
             >;
         };
