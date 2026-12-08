@@ -191,9 +191,9 @@
             display-name = "WinNative Base";
             bindings = <
 &kp TAB       &kp Q  &kp W            &kp E                &kp R                   &kp T          &kp Y        &kp U                        &kp I                 &kp O             &kp P     &BKSPDelete
-&lt 4 ESCAPE  &kp A  &HML LEFT_ALT S  &HML LEFT_CONTROL D  &HMShiftL LEFT_SHIFT F  &kp G          &kp H        &HMRShiftR RIGHT_SHIFT J     &HMR RIGHT_CONTROL K  &HMR RIGHT_ALT L  &kp SEMI  &kp SQT
+&lt 5 ESCAPE  &kp A  &HML LEFT_ALT S  &HML LEFT_CONTROL D  &HMShiftL LEFT_SHIFT F  &kp G          &kp H        &HMRShiftR RIGHT_SHIFT J     &HMR RIGHT_CONTROL K  &HMR RIGHT_ALT L  &kp SEMI  &kp SQT
 &kp LSHFT     &kp Z  &kp X            &kp C                &kp V                   &kp B          &kp N        &kp M                        &kp COMMA             &kp DOT           &kp FSLH  &kp RIGHT_ALT
-                                      &kp LEFT_GUI         &lt 5 MINUS             &lt 3 SPACE    &lt 2 ENTER  &TMBShiftR LEFT_SHIFT UNDER  &kp RIGHT_CONTROL
+                                      &kp LEFT_GUI         &lt 4 MINUS             &lt 3 SPACE    &lt 2 ENTER  &TMBShiftR LEFT_SHIFT UNDER  &kp RIGHT_CONTROL
             >;
         };
 
@@ -207,9 +207,9 @@
             display-name = "WinAHK Base";
             bindings = <
 &kp TAB         &kp Q  &kp W            &kp E             &kp R                   &kp T          &kp Y        &kp U                             &kp I            &kp O            &kp P     &BKSPDelete
-&lt 4 CAPSLOCK  &kp A  &HML LEFT_GUI S  &HML LEFT_ALT D   &HMShiftL LEFT_SHIFT F  &kp G          &kp H        &HMRShiftR RIGHT_SHIFT J          &HMR LEFT_ALT K  &HMR LEFT_GUI L  &kp SEMI  &kp SQT
+&lt 5 CAPSLOCK  &kp A  &HML LEFT_GUI S  &HML LEFT_ALT D   &HMShiftL LEFT_SHIFT F  &kp G          &kp H        &HMRShiftR RIGHT_SHIFT J          &HMR LEFT_ALT K  &HMR LEFT_GUI L  &kp SEMI  &kp SQT
 &kp LSHFT       &kp Z  &kp X            &kp C             &kp V                   &kp B          &kp N        &kp M                             &kp COMMA        &kp DOT          &kp FSLH  &kp LEFT_GUI
-                                        &kp LEFT_CONTROL  &lt 5 MINUS             &lt 3 SPACE    &lt 2 ENTER  &TMBShiftR LEFT_SHIFT UNDERSCORE  &kp LEFT_ALT
+                                        &kp LEFT_CONTROL  &lt 4 MINUS             &lt 3 SPACE    &lt 2 ENTER  &TMBShiftR LEFT_SHIFT UNDERSCORE  &kp LEFT_ALT
             >;
         };
 
@@ -229,29 +229,19 @@
             >;
         };
 
-        symbol_layer {
+        fn_layer {
             // -----------------------------------------------------------------------------------------
             // |  TAB |  !  |  @  |  #  |  $  |  %  |   |  ^  |  &  |  *  |  (  |  )  | BKSP |
             // | CTRL |     |     |     |     |     |   |  -  |  =  |  [  |  ]  |  \  |  `   |
             // | SHFT |     |     |     |     |     |   |  _  |  +  |  {  |  }  | "|" |  ~   |
             //                    | GUI |     | SPC |   | ENT |     | ALT |
 
-            display-name = "Symbol";
+            display-name = "Function";
             bindings = <
 &kp F11  &kp F1  &kp F2  &kp F3  &kp F4  &kp F5    &kp F6  &kp F7  &kp F8  &kp F9  &kp F10       &kp F12
 &trans   &trans  &trans  &trans  &trans  &trans    &trans  &trans  &trans  &trans  &trans        &trans
 &trans   &trans  &trans  &trans  &trans  &trans    &trans  &trans  &trans  &trans  &kp CAPSLOCK  &trans
                          &trans  &trans  &trans    &trans  &trans  &trans
-            >;
-        };
-
-        vim_layer {
-            display-name = "Vim Navigation";
-            bindings = <
-&trans  &trans        &kp LC(RIGHT)  &trans                       &trans  &trans          &kp LC(C)  &kp PAGE_UP  &kp HOME      &trans     &kp LC(V)  &trans
-&trans  &kp LC(HOME)  &trans         &HML LEFT_CONTROL PAGE_DOWN  &trans  &kp LC(END)     &kp LEFT   &kp DOWN     &kp UP_ARROW  &kp RIGHT  &trans     &trans
-&trans  &trans        &kp LC(X)      &trans                       &trans  &kp LC(LEFT)    &trans     &trans       &trans        &kp END    &trans     &trans
-                                     &trans                       &trans  &trans          &trans     &trans       &trans
             >;
         };
 
@@ -262,6 +252,36 @@
 &trans  &trans  &trans  &trans  &trans  &trans    &msc SCRL_DOWN  &mmv MOVE_LEFT  &mmv MOVE_DOWN   &mmv MOVE_RIGHT  &trans  &trans
 &trans  &trans  &trans  &trans  &trans  &trans    &trans          &msc SCRL_LEFT  &msc SCRL_RIGHT  &trans           &trans  &trans
                         &trans  &trans  &trans    &mkp LCLK       &mkp RCLK       &trans
+            >;
+        };
+
+        vim_win_native_layer {
+            display-name = "Vim WinNative";
+            bindings = <
+&trans  &trans        &kp LC(RIGHT)  &trans                       &trans  &trans          &kp LC(C)  &kp PAGE_UP  &kp HOME      &trans     &kp LC(V)  &trans
+&trans  &kp LC(HOME)  &trans         &HML LEFT_CONTROL PAGE_DOWN  &trans  &kp LC(END)     &kp LEFT   &kp DOWN     &kp UP_ARROW  &kp RIGHT  &trans     &trans
+&trans  &trans        &kp LC(X)      &trans                       &trans  &kp LC(LEFT)    &trans     &trans       &trans        &kp END    &trans     &trans
+                                     &trans                       &trans  &trans          &trans     &trans       &trans
+            >;
+        };
+
+        vim_win_ahk_layer {
+            display-name = "Vim WinAhk";
+            bindings = <
+&trans  &trans        &kp LA(RIGHT)  &trans                   &trans  &trans          &kp LA(C)  &kp PAGE_UP  &kp HOME      &trans     &kp LA(V)  &trans
+&trans  &kp LA(HOME)  &trans         &HML LEFT_ALT PAGE_DOWN  &trans  &kp LA(END)     &kp LEFT   &kp DOWN     &kp UP_ARROW  &kp RIGHT  &trans     &trans
+&trans  &trans        &kp LA(X)      &trans                   &trans  &kp LA(LEFT)    &trans     &trans       &trans        &kp END    &trans     &trans
+                                     &trans                   &trans  &trans          &trans     &trans       &trans
+            >;
+        };
+
+        vim_mac_layer {
+            display-name = "Vim Mac Layer";
+            bindings = <
+&trans  &trans        &kp LC(RIGHT)  &trans                       &trans  &trans          &kp LC(C)  &kp PAGE_UP  &kp HOME      &trans     &kp LC(V)  &trans
+&trans  &kp LC(HOME)  &trans         &HML LEFT_CONTROL PAGE_DOWN  &trans  &kp LC(END)     &kp LEFT   &kp DOWN     &kp UP_ARROW  &kp RIGHT  &trans     &trans
+&trans  &trans        &kp LC(X)      &trans                       &trans  &kp LC(LEFT)    &trans     &trans       &trans        &kp END    &trans     &trans
+                                     &trans                       &trans  &trans          &trans     &trans       &trans
             >;
         };
 
@@ -293,7 +313,7 @@
 
         SystemLayer {
             if-layers = <2 3>;
-            then-layer = <6>;
+            then-layer = <8>;
         };
     };
 };
