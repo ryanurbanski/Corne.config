@@ -288,10 +288,10 @@
         vim_mac_layer {
             display-name = "Vim Mac Layer";
             bindings = <
-&trans  &trans        &kp LC(RIGHT)  &trans                       &trans  &trans          &kp LC(C)  &kp PAGE_UP  &kp HOME      &trans     &kp LC(V)  &trans
-&trans  &kp LC(HOME)  &trans         &HML LEFT_CONTROL PAGE_DOWN  &trans  &kp LC(END)     &kp LEFT   &kp DOWN     &kp UP_ARROW  &kp RIGHT  &trans     &trans
-&trans  &trans        &kp LC(X)      &trans                       &trans  &kp LC(LEFT)    &trans     &trans       &trans        &kp END    &trans     &trans
-                                     &trans                       &trans  &trans          &trans     &trans       &trans
+&trans  &trans            &kp LA(RIGHT)  &trans                   &trans  &trans          &kp LG(C)  &kp PAGE_UP  &kp LG(LEFT)  &trans         &kp LG(V)  &trans
+&trans  &kp LG(UP_ARROW)  &trans         &HML LEFT_ALT PAGE_DOWN  &trans  &kp LG(DOWN)    &kp LEFT   &kp DOWN     &kp UP_ARROW  &kp RIGHT      &trans     &trans
+&trans  &trans            &kp LG(X)      &trans                   &trans  &kp LA(LEFT)    &trans     &trans       &trans        &kp LG(RIGHT)  &trans     &trans
+                                         &trans                   &trans  &trans          &trans     &trans       &trans
             >;
         };
 
