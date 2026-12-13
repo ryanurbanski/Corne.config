@@ -19,7 +19,6 @@
             #binding-cells = <0>;
             bindings = <&kp SINGLE_QUOTE>, <&kp RETURN>;
         };
-
         HMRShiftR: HMRShiftR {
             compatible = "zmk,behavior-hold-tap";
             label = "HMRSHIFTR";
@@ -27,7 +26,6 @@
 
             #binding-cells = <2>;
             tapping-term-ms = <200>;
-            retro-tap;
             hold-trigger-key-positions = <0 1 2 12 24 25 13 14 26 27 28 29 17 16 15 3 4 5 36 37 38 39 40 41 8 9 10 11 23 35 34 33>;
             hold-trigger-on-release;
             flavor = "tap-preferred";
@@ -39,8 +37,7 @@
             bindings = <&kp>, <&kp>;
 
             #binding-cells = <2>;
-            tapping-term-ms = <200>;
-            retro-tap;
+            tapping-term-ms = <240>;
             hold-trigger-key-positions = <39 40 41 6 7 8 9 10 11 35 23 34 22 21 20 19 18 30 31 33 32 38 37 36 3 2 1 0 12 24 25 26 27>;
             hold-trigger-on-release;
             flavor = "tap-preferred";
@@ -162,6 +159,7 @@
         brace_left {
             bindings = <&kp LEFT_BRACE>;
             key-positions = <2 3>;
+            timeout-ms = <40>;
             layers = <1 3 4 0 2>;
         };
 
@@ -174,6 +172,7 @@
         lessthan_left {
             bindings = <&kp LESS_THAN>;
             key-positions = <4 3>;
+            timeout-ms = <40>;
             layers = <1 3 4 0 2>;
         };
 
@@ -268,7 +267,7 @@
         vim_win_native_layer {
             display-name = "Vim WinNative";
             bindings = <
-&trans  &trans        &kp LC(RIGHT)  &trans                       &trans  &trans          &kp LC(C)  &kp PAGE_UP  &kp HOME      &trans     &kp LC(V)  &trans
+&trans  &trans        &kp LC(RIGHT)  &trans                       &trans  &trans          &kp LC(C)  &kp PAGE_UP  &kp HOME      &trans     &kp LC(V)  &kp LC(W)
 &trans  &kp LC(HOME)  &trans         &HML LEFT_CONTROL PAGE_DOWN  &trans  &kp LC(END)     &kp LEFT   &kp DOWN     &kp UP_ARROW  &kp RIGHT  &trans     &trans
 &trans  &trans        &kp LC(X)      &trans                       &trans  &kp LC(LEFT)    &trans     &trans       &trans        &kp END    &trans     &trans
                                      &trans                       &trans  &trans          &trans     &trans       &trans
@@ -278,7 +277,7 @@
         vim_win_ahk_layer {
             display-name = "Vim WinAhk";
             bindings = <
-&trans  &trans        &kp LA(RIGHT)  &trans                   &trans  &trans          &kp LA(C)  &kp PAGE_UP  &kp HOME      &trans     &kp LA(V)  &trans
+&trans  &trans        &kp LA(RIGHT)  &trans                   &trans  &trans          &kp LA(C)  &kp PAGE_UP  &kp HOME      &trans     &kp LA(V)  &kp LC(W)
 &trans  &kp LA(HOME)  &trans         &HML LEFT_ALT PAGE_DOWN  &trans  &kp LA(END)     &kp LEFT   &kp DOWN     &kp UP_ARROW  &kp RIGHT  &trans     &trans
 &trans  &trans        &kp LA(X)      &trans                   &trans  &kp LA(LEFT)    &trans     &trans       &trans        &kp END    &trans     &trans
                                      &trans                   &trans  &trans          &trans     &trans       &trans
@@ -288,7 +287,7 @@
         vim_mac_layer {
             display-name = "Vim Mac Layer";
             bindings = <
-&trans  &trans            &kp LA(RIGHT)  &trans                   &trans  &trans          &kp LG(C)  &kp PAGE_UP  &kp LG(LEFT)  &trans         &kp LG(V)  &trans
+&trans  &trans            &kp LA(RIGHT)  &trans                   &trans  &trans          &kp LG(C)  &kp PAGE_UP  &kp LG(LEFT)  &trans         &kp LG(V)  &kp LC(W)
 &trans  &kp LG(UP_ARROW)  &trans         &HML LEFT_ALT PAGE_DOWN  &trans  &kp LG(DOWN)    &kp LEFT   &kp DOWN     &kp UP_ARROW  &kp RIGHT      &trans     &trans
 &trans  &trans            &kp LG(X)      &trans                   &trans  &kp LA(LEFT)    &trans     &trans       &trans        &kp LG(RIGHT)  &trans     &trans
                                          &trans                   &trans  &trans          &trans     &trans       &trans
