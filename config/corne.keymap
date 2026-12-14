@@ -37,7 +37,7 @@
             bindings = <&kp>, <&kp>;
 
             #binding-cells = <2>;
-            tapping-term-ms = <240>;
+            tapping-term-ms = <185>;
             hold-trigger-key-positions = <39 40 41 6 7 8 9 10 11 35 23 34 22 21 20 19 18 30 31 33 32 38 37 36 3 2 1 0 12 24 25 26 27>;
             hold-trigger-on-release;
             flavor = "tap-preferred";
@@ -287,7 +287,7 @@
         vim_mac_layer {
             display-name = "Vim Mac Layer";
             bindings = <
-&trans  &trans            &kp LA(RIGHT)  &trans                   &trans  &trans          &kp LG(C)  &kp PAGE_UP  &kp LG(LEFT)  &trans         &kp LG(V)  &kp LC(W)
+&trans  &trans            &kp LA(RIGHT)  &trans                   &trans  &trans          &kp LG(C)  &kp PAGE_UP  &kp LG(LEFT)  &trans         &kp LG(V)  &kp LA(BACKSPACE)
 &trans  &kp LG(UP_ARROW)  &trans         &HML LEFT_ALT PAGE_DOWN  &trans  &kp LG(DOWN)    &kp LEFT   &kp DOWN     &kp UP_ARROW  &kp RIGHT      &trans     &trans
 &trans  &trans            &kp LG(X)      &trans                   &trans  &kp LA(LEFT)    &trans     &trans       &trans        &kp LG(RIGHT)  &trans     &trans
                                          &trans                   &trans  &trans          &trans     &trans       &trans
